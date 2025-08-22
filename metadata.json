@@ -1,0 +1,27 @@
+{
+  "title": "OdinTools - Create SPL Tokens on Solana Instantly",
+  "description": "Deploy Solana SPL tokens instantly with OdinTools. No coding required, just point, click, and launch your crypto project with ease. Add liquidity, manage your portfolio, and track market performance.",
+  "keywords": "Solana,SPL Token,Create Token,Crypto Launchpad,DEX Liquidity,Token Creator,Blockchain Tools,Raydium,Jupiter",
+  "og_tags": {
+    "title": "OdinTools - Create SPL Tokens on Solana Instantly",
+    "description": "Deploy Solana SPL tokens instantly with OdinTools. No coding required, just point, click, and launch your crypto project with ease. Add liquidity, manage your portfolio, and track market performance.",
+    "url": "https://odintools.net",
+    "site_name": "OdinTools",
+    "locale": "en_US",
+    "image": "https://odintools.net/images/android-chrome-512x512.png",
+    "image:width": "512",
+    "image:height": "512",
+    "image:alt": "OdinTools Logo",
+    "type": "website"
+  },
+  "twitter_cards": {
+    "card": "summary_large_image",
+    "title": "OdinTools - Create SPL Tokens on Solana Instantly",
+    "description": "Deploy Solana SPL tokens instantly with OdinTools. No coding required, just point, click, and launch your crypto project with ease. Add liquidity, manage your portfolio, and track market performance.",
+    "image": "https://odintools.net/images/android-chrome-512x512.png"
+  },
+  "canonical": "",
+  "language": "en",
+  "favicon": "https://odintools.net/images/favicon.ico",
+  "structured_data": []
+}
